@@ -45,7 +45,7 @@ Question: {question}
 Give a helpful, specific answer based on the movies above."""
 
     response = _client.chat.completions.create(
-        model="qwen/qwen3.6-27b",
+        model="openai/gpt-oss-120b",
         messages=[{"role": "user", "content": prompt}],
         max_tokens=1000,
         reasoning_effort="none"
