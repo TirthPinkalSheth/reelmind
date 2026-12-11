@@ -48,7 +48,7 @@ Give a helpful, specific answer based on the movies above."""
         model="openai/gpt-oss-120b",
         messages=[{"role": "user", "content": prompt}],
         max_tokens=1000,
-        reasoning_effort="none"
+        reasoning_effort="low"
     )
     return response.choices[0].message.content
 
